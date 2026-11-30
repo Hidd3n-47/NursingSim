@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4770058768827681277}
   - component: {fileID: 5405806026830749069}
   m_Layer: 3
-  m_Name: Prop
+  m_Name: S_CoffeeMug
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
