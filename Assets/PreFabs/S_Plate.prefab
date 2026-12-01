@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &1102489940888921139
+--- !u!1 &9161181167233435801
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,40 +8,40 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 978805903181184950}
-  - component: {fileID: 3657514888239781192}
-  - component: {fileID: 4770058768827681277}
-  - component: {fileID: 5405806026830749069}
+  - component: {fileID: 3486093596232395661}
+  - component: {fileID: 4475359521110379231}
+  - component: {fileID: 6455528986569114517}
+  - component: {fileID: 8256866015724527578}
   m_Layer: 3
-  m_Name: S_CoffeeMug
+  m_Name: S_Plate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &978805903181184950
+--- !u!4 &3486093596232395661
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1102489940888921139}
+  m_GameObject: {fileID: 9161181167233435801}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -4.20282, y: 1.02545, z: -2.22899}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 215258949591460116}
+  - {fileID: 8400358462073304229}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &3657514888239781192
+--- !u!23 &4475359521110379231
 MeshRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1102489940888921139}
+  m_GameObject: {fileID: 9161181167233435801}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -84,13 +84,13 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4770058768827681277
+--- !u!65 &6455528986569114517
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1102489940888921139}
+  m_GameObject: {fileID: 9161181167233435801}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -105,13 +105,13 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.1, y: 0.1, z: 0.1}
   m_Center: {x: 0, y: 0.05, z: 0}
---- !u!54 &5405806026830749069
+--- !u!54 &8256866015724527578
 Rigidbody:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1102489940888921139}
+  m_GameObject: {fileID: 9161181167233435801}
   serializedVersion: 5
   m_Mass: 1
   m_LinearDamping: 0
@@ -132,13 +132,13 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!1001 &393635757214011135
+--- !u!1001 &8295253376219616078
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 978805903181184950}
+    m_TransformParent: {fileID: 3486093596232395661}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -201,12 +201,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3507311796180004833, guid: c71d121f4200c3c45a9854de417c9711, type: 3}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -3356670259505864488, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
+    - {fileID: 2088257520023717626, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
---- !u!4 &215258949591460116 stripped
+--- !u!4 &8400358462073304229 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
-  m_PrefabInstance: {fileID: 393635757214011135}
+  m_PrefabInstance: {fileID: 8295253376219616078}
   m_PrefabAsset: {fileID: 0}
