@@ -2,107 +2,124 @@ using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
 
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
+
 internal class PlayerControllerState : IState
 {
-    [Header("Camera Look Settings")]
-    [SerializeField] private Camera playerCamera;
-    [SerializeField] private float mouseSensitivity = 0.2f;
-    [SerializeField] private float maxLookAngle = 85f;
+    [Header("Camera Movement")]
+    [SerializeField] private Camera _playerCamera;
+    [SerializeField] private float  _lookSensitivity = 1.0f;
+    [SerializeField] private float  _maxLookAngle    = 85f;
 
-    [Header("Movement Settings")]
-    [SerializeField] private LayerMask walkableLayer = ~0;
-    [SerializeField] private LayerMask obstacleLayer;
-    [SerializeField] private GameObject walkPromptUI;
-    [SerializeField] private float maxClickDistance = 100f;
-    [SerializeField] private Transform rotationObject;
+    [Header("Movement")]
+    [SerializeField] private NavMeshAgent _agent;
+    [SerializeField] private float        _maxClickDistance = 100f;
+    [SerializeField] private LayerMask    _walkableLayer    = ~0;
+    [SerializeField] private LayerMask    _obstacleLayer;
+    [SerializeField] private Transform    _walkPromptUI;
+    [SerializeField] private Transform    _horizontalRotationObject;
 
-    [Header("Click Effect Settings")]
-    [SerializeField] private GameObject clickEffectPrefab;
-    [SerializeField] private float surfaceOffset = 0.05f;
-    [SerializeField] private float effectLifetime = 2f;
+    [Header("Click Effect")]
+    [SerializeField] private Transform _clickEffectPrefab;
+    [SerializeField] private float     _surfaceOffset  = 0.05f;
+    [SerializeField] private float     _effectLifetime = 2f;
 
-    [SerializeField] private NavMeshAgent agent;
-    private float verticalRotation = 0f;
+    private PlayerInfo _playerInfo;
+
+    private float _verticalRotation = 0f;
+
+    private void Start()
+    {
+        _playerInfo = GetComponentInParent<PlayerInfo>();
+    }
+
+    public override void OnStateEnter()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+    }
 
     public override void StateUpdate()
     {
-        if (Mouse.current == null) return;
-
         HandleClickToMove();
         HandleCameraLook();
+
+#if UNITY_EDITOR
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            EditorApplication.isPlaying = false;
+        }
+#endif
+    }
+
+    public override void OnStateExit()
+    {
+        Cursor.lockState = CursorLockMode.None;
     }
 
     private void HandleClickToMove()
     {
         Vector2 mousePos = Mouse.current.position.ReadValue();
-        Ray ray = playerCamera.ScreenPointToRay(mousePos);
-        LayerMask combinedMask = walkableLayer | obstacleLayer;
+        Ray     ray      = _playerCamera.ScreenPointToRay(mousePos);
+
+        LayerMask combinedMask = _walkableLayer | _obstacleLayer;
 
         bool canWalkHere = false;
 
-        // Continuously cast a ray every frame to check what's under the cursor
-        if (Physics.Raycast(ray, out RaycastHit hit, maxClickDistance, combinedMask))
+        if (Physics.Raycast(ray, out RaycastHit hit, _maxClickDistance, combinedMask))
         {
-            // Check if the first hit object is on the walkable layer
-            if (((1 << hit.collider.gameObject.layer) & walkableLayer) != 0)
+            //todo both if's can be made nicer.
+            if (((1 << hit.collider.gameObject.layer) & _walkableLayer) != 0)
             {
                 canWalkHere = true;
 
-                // Only move the agent when the left mouse button is clicked
                 if (Mouse.current.leftButton.wasPressedThisFrame)
                 {
-                    agent.SetDestination(hit.point);
-                    SpawnClickEffect(hit.point, hit.normal);
+                    _agent.SetDestination(hit.point);
+
+                    SpawnClickEffect(hit.point);
                 }
             }
-         
 
+            //todo distance.
+            //todo not moving.
+            //todo maybe nicer??
+            if (((1 << hit.collider.gameObject.layer) & _obstacleLayer) != 0 && Mouse.current.leftButton.wasPressedThisFrame)
+            {
+                _playerInfo.InpsectedItem = hit.transform;
+            }
         }
 
+        //todo I think we can remove this or change this to when we hover.
         // Show or hide the UI prompt based on the hover result
-        if (walkPromptUI != null && walkPromptUI.activeSelf != canWalkHere)
+        if (_walkPromptUI && _walkPromptUI.gameObject.activeSelf != canWalkHere)
         {
-            walkPromptUI.SetActive(canWalkHere);
+            _walkPromptUI.gameObject.SetActive(canWalkHere);
         }
     }
 
-    private void SpawnClickEffect(Vector3 position, Vector3 surfaceNormal)
+    private void SpawnClickEffect(Vector3 position)
     {
-        if (clickEffectPrefab == null) return;
-
-        Vector3 spawnPosition = position + (surfaceNormal * surfaceOffset);
-
+        Vector3    spawnPosition = position + (Vector3.up * _surfaceOffset);
         Quaternion spawnRotation = Quaternion.LookRotation(Vector3.up);
 
-        GameObject spawnedEffect = Instantiate(clickEffectPrefab, spawnPosition, spawnRotation);
+        Transform  spawnedEffect = Instantiate(_clickEffectPrefab, spawnPosition, spawnRotation);
 
-        Destroy(spawnedEffect, effectLifetime);
+        Destroy(spawnedEffect.gameObject, _effectLifetime);
     }
 
     private void HandleCameraLook()
     {
-        Vector2 mouseDelta = Mouse.current.delta.ReadValue();
+        Vector2 mouseDelta      = Mouse.current.delta.ReadValue();
 
-        float mouseX = mouseDelta.x * mouseSensitivity;
-        float mouseY = mouseDelta.y * mouseSensitivity;
+        float   horizontalAngle = mouseDelta.x / Screen.width * 180f * _lookSensitivity;
+        float   verticalAngle   = mouseDelta.y / Screen.height * 180f * _lookSensitivity;
 
-        rotationObject.transform.Rotate(Vector3.up * mouseX);
+        _verticalRotation      -= verticalAngle;
+        _verticalRotation       = Mathf.Clamp(_verticalRotation, -1.0f * _maxLookAngle, _maxLookAngle);
 
-        verticalRotation -= mouseY;
-        verticalRotation = Mathf.Clamp(verticalRotation, -maxLookAngle, maxLookAngle);
-        playerCamera.transform.localRotation = Quaternion.Euler(verticalRotation, 0f, 0f);
-        // if (Mouse.current.rightButton.isPressed)
-        {
-            // Vector2 mouseDelta = Mouse.current.delta.ReadValue();
-
-            //float mouseX = mouseDelta.x * mouseSensitivity;
-            // float mouseY = mouseDelta.y * mouseSensitivity;
-
-            // transform.Rotate(Vector3.up * mouseX);
-
-            // verticalRotation -= mouseY;
-            //verticalRotation = Mathf.Clamp(verticalRotation, -maxLookAngle, maxLookAngle);
-            // playerCamera.transform.localRotation = Quaternion.Euler(verticalRotation, 0f, 0f);
-        }
+        _horizontalRotationObject.Rotate(Vector3.up * horizontalAngle, Space.World);
+        _playerCamera.transform.localRotation = Quaternion.Euler(_verticalRotation, 0.0f, 0.0f);
     }
 }

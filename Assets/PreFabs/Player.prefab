@@ -13,8 +13,7 @@ GameObject:
   - component: {fileID: 7496562723316524430}
   - component: {fileID: 1024581840811819936}
   - component: {fileID: 6480434865660535946}
-  - component: {fileID: 5156632745347908261}
-  - component: {fileID: 8277970347069961910}
+  - component: {fileID: 7251623357428030008}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -141,7 +140,7 @@ NavMeshAgent:
   m_BaseOffset: 1
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
---- !u!114 &5156632745347908261
+--- !u!114 &7251623357428030008
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,37 +149,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 125436736552878828}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2da11cba2ca365e49b381d48dd680849, type: 3}
+  m_Script: {fileID: 11500000, guid: 35bccfe52021ebe419d82792f58249b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  playerCamera: {fileID: 7536255788779957232}
-  inspectPoint: {fileID: 2076583925211633578}
-  playerMovementScript: {fileID: 0}
-  canvas: {fileID: 0}
-  reachDistance: 3
-  inspectableLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  moveSpeed: 10
-  rotationSpeed: 1
---- !u!114 &8277970347069961910
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125436736552878828}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a506f8f852374944ab2749d0b65c7edf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  heldItem: {fileID: 1031556967793505060}
-  holdPosition: {fileID: 6069639171484344178}
-  viewPosition: {fileID: 7192921418745301716}
-  lerpSpeed: 5
-  toggleMode: 1
-  viewRotationOffset: {x: -90, y: 0, z: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInfo
+  InpsectedItem: {fileID: 0}
+  ViewingClipboard: 0
 --- !u!1 &1548482690867904509
 GameObject:
   m_ObjectHideFlags: 0
@@ -212,6 +185,8 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7225338970793098678}
+  - {fileID: 4179111474175881192}
+  - {fileID: 490419166104164107}
   m_Father: {fileID: 2332535865499313422}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8653214289377430985
@@ -260,6 +235,192 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6879749460490944463}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2204838499746372770
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4179111474175881192}
+  - component: {fileID: 5119286873505150448}
+  - component: {fileID: 7377524707762237538}
+  - component: {fileID: 233220191672995002}
+  m_Layer: 0
+  m_Name: Interaction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4179111474175881192
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2204838499746372770}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 757012711722615366}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5119286873505150448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2204838499746372770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 569c0bf8d11ef7e47a8ac5923d950c76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractionState
+  _conditions:
+  - {fileID: 7377524707762237538}
+  - {fileID: 233220191672995002}
+  playerCamera: {fileID: 7536255788779957232}
+  inspectPoint: {fileID: 2076583925211633578}
+  playerMovementScript: {fileID: 0}
+  canvas: {fileID: 0}
+  reachDistance: 3
+  inspectableLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  moveSpeed: 10
+  rotationSpeed: 0.5
+--- !u!114 &7377524707762237538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2204838499746372770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StateCondition
+  _stateToChangeTo: {fileID: 1452492807028338845}
+  _condition:
+    rid: 2951390517355348034
+  references:
+    version: 2
+    RefIds:
+    - rid: 2951390517355348034
+      type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
+      data:
+        _target: {fileID: 7251623357428030008}
+        _memberName: IsInspecting
+        _comparison: 0
+        _value: 0
+--- !u!114 &233220191672995002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2204838499746372770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StateCondition
+  _stateToChangeTo: {fileID: 4213426127658554716}
+  _condition:
+    rid: 2951390517355348035
+  references:
+    version: 2
+    RefIds:
+    - rid: 2951390517355348035
+      type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
+      data:
+        _target: {fileID: 7251623357428030008}
+        _memberName: ViewingClipboard
+        _comparison: 0
+        _value: 1
+--- !u!1 &2590495521065632067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 490419166104164107}
+  - component: {fileID: 4213426127658554716}
+  - component: {fileID: 2413524245030711416}
+  m_Layer: 0
+  m_Name: Clipboard
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &490419166104164107
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2590495521065632067}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 757012711722615366}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4213426127658554716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2590495521065632067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc212592eec6ff447b5699f42c675d45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerClipboardState
+  _conditions: []
+  heldItem: {fileID: 0}
+  holdPosition: {fileID: 0}
+  viewPosition: {fileID: 0}
+  lerpSpeed: 10
+  toggleMode: 1
+  viewRotationOffset: {x: -90, y: 0, z: 0}
+--- !u!114 &2413524245030711416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2590495521065632067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StateCondition
+  _stateToChangeTo: {fileID: 0}
+  _condition:
+    rid: 2951390517355348031
+  references:
+    version: 2
+    RefIds:
+    - rid: 2951390517355348031
+      type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
+      data:
+        _target: {fileID: 0}
+        _memberName: 
+        _comparison: 0
+        _value: 0
 --- !u!1 &5365569441343952859
 GameObject:
   m_ObjectHideFlags: 0
@@ -473,6 +634,8 @@ GameObject:
   m_Component:
   - component: {fileID: 7225338970793098678}
   - component: {fileID: 1452492807028338845}
+  - component: {fileID: 5657171373615135986}
+  - component: {fileID: 2451431616962695491}
   m_Layer: 0
   m_Name: Movement
   m_TagString: Untagged
@@ -507,19 +670,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1816c52367514454fa6e7307110aa5a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControllerState
-  _conditions: []
-  playerCamera: {fileID: 7536255788779957232}
-  mouseSensitivity: 0.1
-  maxLookAngle: 85
-  walkableLayer:
+  _conditions:
+  - {fileID: 5657171373615135986}
+  - {fileID: 2451431616962695491}
+  _playerCamera: {fileID: 7536255788779957232}
+  _lookSensitivity: 1
+  _maxLookAngle: 85
+  _agent: {fileID: 6480434865660535946}
+  _maxClickDistance: 100
+  _walkableLayer:
     serializedVersion: 2
     m_Bits: 4294967295
-  maxClickDistance: 100
-  rotationObject: {fileID: 2332535865499313422}
-  clickEffectPrefab: {fileID: 2932462388595204173, guid: 195847839e09c664c84c882cc9904150, type: 3}
-  surfaceOffset: 0.05
-  effectLifetime: 2
-  agent: {fileID: 6480434865660535946}
+  _obstacleLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  _walkPromptUI: {fileID: 0}
+  _horizontalRotationObject: {fileID: 2332535865499313422}
+  _clickEffectPrefab: {fileID: 213965286020155696, guid: 195847839e09c664c84c882cc9904150, type: 3}
+  _surfaceOffset: 0.05
+  _effectLifetime: 2
+--- !u!114 &5657171373615135986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8809975328940350638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StateCondition
+  _stateToChangeTo: {fileID: 5119286873505150448}
+  _condition:
+    rid: 2951390517355348032
+  references:
+    version: 2
+    RefIds:
+    - rid: 2951390517355348032
+      type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
+      data:
+        _target: {fileID: 7251623357428030008}
+        _memberName: IsInspecting
+        _comparison: 0
+        _value: 1
+--- !u!114 &2451431616962695491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8809975328940350638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StateCondition
+  _stateToChangeTo: {fileID: 4213426127658554716}
+  _condition:
+    rid: 2951390517355348033
+  references:
+    version: 2
+    RefIds:
+    - rid: 2951390517355348033
+      type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
+      data:
+        _target: {fileID: 7251623357428030008}
+        _memberName: ViewingClipboard
+        _comparison: 0
+        _value: 1
 --- !u!1001 &244313213759995285
 PrefabInstance:
   m_ObjectHideFlags: 0
