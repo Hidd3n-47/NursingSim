@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -25,31 +26,33 @@ internal class PlayerClipboardState : IState
 
     private bool isViewing = false;
 
+    private PlayerInfo _playerInfo;
+
+    private void Start()
+    {
+        _playerInfo = GetComponentInParent<PlayerInfo>();
+    }
+
+    public override void OnStateEnter()
+    {
+        isViewing = true;
+        Cursor.lockState = CursorLockMode.None;
+    }
+
+    public override void OnStateExit()
+    {
+        isViewing = false;
+        Cursor.lockState = CursorLockMode.Locked;
+    }
 
     public override void StateUpdate()
     {
-        if (heldItem == null || holdPosition == null || viewPosition == null)
-            return;
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            isViewing = false;
+        }
 
-        HandleInput();
         MoveItem();
-    }
-
-    private void HandleInput()
-    {
-        if (Keyboard.current == null) return;
-
-        if (toggleMode)
-        {
-            if (Keyboard.current.spaceKey.wasPressedThisFrame)
-            {
-                isViewing = !isViewing;
-            }
-        }
-        else
-        {
-            isViewing = Keyboard.current.spaceKey.isPressed;
-        }
     }
 
     private void MoveItem()
@@ -64,5 +67,10 @@ internal class PlayerClipboardState : IState
         // Smoothly interpolate position and rotation
         heldItem.position = Vector3.Lerp(heldItem.position, target.position, Time.deltaTime * lerpSpeed);
         heldItem.rotation = Quaternion.Slerp(heldItem.rotation, targetRotation, Time.deltaTime * lerpSpeed);
+
+        if (Vector3.Distance(heldItem.transform.position, holdPosition.position) < 0.01f && Quaternion.Angle(heldItem.transform.rotation, holdPosition.rotation) < 1.0f)
+        {
+            _playerInfo.ViewingClipboard = false;
+        }
     }
 }

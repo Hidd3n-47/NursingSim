@@ -9,8 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2332535865499313422}
-  - component: {fileID: 288408328427077654}
-  - component: {fileID: 7496562723316524430}
   - component: {fileID: 1024581840811819936}
   - component: {fileID: 6480434865660535946}
   - component: {fileID: 7251623357428030008}
@@ -38,63 +36,6 @@ Transform:
   - {fileID: 757012711722615366}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!33 &288408328427077654
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125436736552878828}
-  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &7496562723316524430
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125436736552878828}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!136 &1024581840811819936
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -284,16 +225,11 @@ MonoBehaviour:
   _conditions:
   - {fileID: 7377524707762237538}
   - {fileID: 233220191672995002}
-  playerCamera: {fileID: 7536255788779957232}
-  inspectPoint: {fileID: 2076583925211633578}
-  playerMovementScript: {fileID: 0}
-  canvas: {fileID: 0}
+  _playerCamera: {fileID: 7536255788779957232}
+  _inspectPoint: {fileID: 2076583925211633578}
   reachDistance: 3
-  inspectableLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  moveSpeed: 10
-  rotationSpeed: 0.5
+  _moveSpeed: 10
+  _rotationSpeed: 0.5
 --- !u!114 &7377524707762237538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -389,10 +325,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc212592eec6ff447b5699f42c675d45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerClipboardState
-  _conditions: []
-  heldItem: {fileID: 0}
-  holdPosition: {fileID: 0}
-  viewPosition: {fileID: 0}
+  _conditions:
+  - {fileID: 2413524245030711416}
+  heldItem: {fileID: 1031556967793505060}
+  holdPosition: {fileID: 6069639171484344178}
+  viewPosition: {fileID: 7192921418745301716}
   lerpSpeed: 10
   toggleMode: 1
   viewRotationOffset: {x: -90, y: 0, z: 0}
@@ -408,7 +345,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1282fa18f76beac4888127e00cf05c6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StateCondition
-  _stateToChangeTo: {fileID: 0}
+  _stateToChangeTo: {fileID: 1452492807028338845}
   _condition:
     rid: 2951390517355348031
   references:
@@ -417,8 +354,8 @@ MonoBehaviour:
     - rid: 2951390517355348031
       type: {class: BoolCondition, ns: , asm: Assembly-CSharp}
       data:
-        _target: {fileID: 0}
-        _memberName: 
+        _target: {fileID: 7251623357428030008}
+        _memberName: ViewingClipboard
         _comparison: 0
         _value: 0
 --- !u!1 &5365569441343952859
@@ -689,6 +626,7 @@ MonoBehaviour:
   _clickEffectPrefab: {fileID: 213965286020155696, guid: 195847839e09c664c84c882cc9904150, type: 3}
   _surfaceOffset: 0.05
   _effectLifetime: 2
+  _distanceToInteract: 1
 --- !u!114 &5657171373615135986
 MonoBehaviour:
   m_ObjectHideFlags: 0

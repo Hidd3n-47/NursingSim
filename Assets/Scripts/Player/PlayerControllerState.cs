@@ -26,9 +26,14 @@ internal class PlayerControllerState : IState
     [SerializeField] private float     _surfaceOffset  = 0.05f;
     [SerializeField] private float     _effectLifetime = 2f;
 
+    [Header("Interaction")]
+    [SerializeField] private float _distanceToInteract = 1.0f;
+
     private PlayerInfo _playerInfo;
 
     private float _verticalRotation = 0f;
+
+    Transform _hitObject;
 
     private void Start()
     {
@@ -42,6 +47,11 @@ internal class PlayerControllerState : IState
 
     public override void StateUpdate()
     {
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            _playerInfo.ViewingClipboard = true;
+        }
+
         HandleClickToMove();
         HandleCameraLook();
 
@@ -55,7 +65,14 @@ internal class PlayerControllerState : IState
 
     public override void OnStateExit()
     {
-        Cursor.lockState = CursorLockMode.None;
+        if(_hitObject)
+        {
+            foreach (var item in _hitObject.GetComponentsInChildren<Outline>())
+            {
+                item.enabled = false;
+            }
+            _hitObject = null;
+        }
     }
 
     private void HandleClickToMove()
@@ -67,8 +84,47 @@ internal class PlayerControllerState : IState
 
         bool canWalkHere = false;
 
+        bool hovering = false;
+
         if (Physics.Raycast(ray, out RaycastHit hit, _maxClickDistance, combinedMask))
         {
+            //todo distance.
+            //todo not moving.
+            //todo maybe nicer??
+            if (((1 << hit.collider.gameObject.layer) & _obstacleLayer) != 0 && Vector3.Distance(hit.transform.position, transform.position) < _distanceToInteract)
+            {
+                hovering = true;
+
+                if (_hitObject && _hitObject != hit.transform)
+                {
+                    foreach (var item in _hitObject.GetComponentsInChildren<Outline>())
+                    {
+                        item.enabled = false;
+                    }
+                }
+
+                _hitObject = hit.transform;
+
+                foreach (var item in _hitObject.GetComponentsInChildren<Outline>())
+                {
+                    item.enabled = true;
+                }
+
+                if (Mouse.current.leftButton.wasPressedThisFrame)
+                {
+                    _playerInfo.InpsectedItem = hit.transform;
+                    return;
+                }
+            }
+
+            if (!hovering && _hitObject)
+            {
+                foreach (var item in _hitObject.GetComponentsInChildren<Outline>())
+                {
+                    item.enabled = false;
+                }
+            }
+
             //todo both if's can be made nicer.
             if (((1 << hit.collider.gameObject.layer) & _walkableLayer) != 0)
             {
@@ -82,13 +138,6 @@ internal class PlayerControllerState : IState
                 }
             }
 
-            //todo distance.
-            //todo not moving.
-            //todo maybe nicer??
-            if (((1 << hit.collider.gameObject.layer) & _obstacleLayer) != 0 && Mouse.current.leftButton.wasPressedThisFrame)
-            {
-                _playerInfo.InpsectedItem = hit.transform;
-            }
         }
 
         //todo I think we can remove this or change this to when we hover.
