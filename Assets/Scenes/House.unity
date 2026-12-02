@@ -7911,6 +7911,10 @@ PrefabInstance:
       value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 1452492807028338845, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: _walkableLayer.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 1452492807028338845, guid: 4b7ee017980e303458aa72b149104857, type: 3}
       propertyPath: InspectableLayer.m_Bits
       value: 8
       objectReference: {fileID: 0}
