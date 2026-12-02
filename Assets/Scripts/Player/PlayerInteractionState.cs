@@ -30,17 +30,9 @@ internal class PlayerInteractionState : IState
 
     public override void OnStateEnter()
     {
-        Rigidbody propRb = _playerInfo.InpsectedItem.GetComponent<Rigidbody>();
-
         _originalPos     = _playerInfo.InpsectedItem.transform.position;
         _originalRot     = _playerInfo.InpsectedItem.transform.rotation;
         _originalParent  = _playerInfo.InpsectedItem.transform.parent;
-
-        if (propRb != null)
-        {
-            propRb.isKinematic      = true;
-            propRb.detectCollisions = false;
-        }
 
         _playerInfo.InpsectedItem.transform.SetParent(_inspectPoint);
 
@@ -78,16 +70,8 @@ internal class PlayerInteractionState : IState
 
     private void FinishPutDown()
     {
-        Rigidbody propRb = _playerInfo.InpsectedItem.GetComponent<Rigidbody>();
-
         _playerInfo.InpsectedItem.transform.position = _originalPos;
         _playerInfo.InpsectedItem.transform.rotation = _originalRot;
-
-        if (propRb != null)
-        {
-            propRb.isKinematic      = false;
-            propRb.detectCollisions = true;
-        }
 
         _playerInfo.InpsectedItem = null;
     }
