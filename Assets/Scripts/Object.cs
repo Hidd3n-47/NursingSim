@@ -1,0 +1,24 @@
+using System;
+using System.Collections;
+using UnityEngine;
+
+public enum ObjectType
+{
+    Positive,
+    Nothing,
+    Hazard
+}
+
+[Serializable]
+public class ObjectVariant
+{
+    public Transform  prefab;
+    public ObjectType type;
+}
+
+[CreateAssetMenu(fileName = "Object", menuName = "Scriptable Objects/Object")]
+public class Object : ScriptableObject
+{
+    public bool            interactable;
+    public ObjectVariant[] variants;
+}

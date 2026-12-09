@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67f43549b45a06d478194c1c64cf3370, type: 3}
+  m_Name: Mug
+  m_EditorClassIdentifier: Assembly-CSharp::Object
+  interactable: 1
+  variants:
+  - prefab: {fileID: 7761285467583769367, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
+    type: 0
+  - prefab: {fileID: 8817099654451134866, guid: cbb72cfb89a528d4a9d89c265a54d74c, type: 3}
+    type: 2
