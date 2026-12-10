@@ -24,6 +24,10 @@ public class Spawner : MonoBehaviour
 
         var obj = Instantiate(_spawnedPrefab, transforms[randSpawnIndex]);
         Instantiate(_objectScriptableObject.variants[randomVariant].prefab, obj);
+
+        var item = obj.GetComponent<Item>();
+        item.ObjectType = _objectScriptableObject.variants[randomVariant].type;
+        item.RelatedQuestionIndex = _objectScriptableObject.relatedQuestionIndex;
     }
 
     private void OnDrawGizmos()

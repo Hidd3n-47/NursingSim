@@ -19,6 +19,7 @@ public class ObjectVariant
 [CreateAssetMenu(fileName = "Object", menuName = "Scriptable Objects/Object")]
 public class Object : ScriptableObject
 {
+    public int             relatedQuestionIndex;
     public bool            interactable;
     public ObjectVariant[] variants;
 }
