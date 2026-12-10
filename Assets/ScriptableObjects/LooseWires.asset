@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Object
   interactable: 0
   variants:
-  - prefab: {fileID: 2341199111129493615, guid: 5fd1e75b95590eb47a8b73dc4edd0feb, type: 3}
+  - prefab: {fileID: -8679921383154817045, guid: 201ecb252099eba46bdfbbf1ca12ad2d, type: 3}
     type: 2

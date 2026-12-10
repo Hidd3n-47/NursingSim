@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_KitchenTilesWorldSpace
-  m_Shader: {fileID: -6465566751694194690, guid: 93d7d804e248cf94a8ecb4bcfc1d5842, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: c3fd3ceac9402474a9be30f869aaa0d0, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -122,7 +122,7 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Metallic: 0
-    - _NormalStrength: 1
+    - _NormalStrength: 0.4
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
