@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67f43549b45a06d478194c1c64cf3370, type: 3}
   m_Name: Rug
   m_EditorClassIdentifier: Assembly-CSharp::Object
+  relatedQuestionIndex: 1
   interactable: 0
   variants:
   - prefab: {fileID: -8679921383154817045, guid: 97890592fc5c71f478275c4cfe4dd18b, type: 3}

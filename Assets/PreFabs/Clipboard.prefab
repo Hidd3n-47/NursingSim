@@ -2337,7 +2337,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Are there any loose wires?
+  m_text: Have power cables been safely tucked away?
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 740c0e6deb83b5a48bad1c3d916b54d2, type: 2}
   m_sharedMaterial: {fileID: -3789731755942767672, guid: 740c0e6deb83b5a48bad1c3d916b54d2, type: 2}
@@ -2364,8 +2364,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 5
-  m_fontSizeBase: 5
+  m_fontSize: 3.7
+  m_fontSizeBase: 3.7
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
