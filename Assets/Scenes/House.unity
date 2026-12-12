@@ -4978,7 +4978,7 @@ GameObject:
   - component: {fileID: 367249434}
   - component: {fileID: 367249433}
   m_Layer: 0
-  m_Name: Cube (53)
+  m_Name: kitchentileblockout3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4992,12 +4992,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 367249431}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0.000004485249}
-  m_LocalPosition: {x: -2.8999999, y: 1.1, z: -3.85}
-  m_LocalScale: {x: 1, y: 0.5, z: 0.15}
+  m_LocalRotation: {x: -0, y: -0.70710576, z: -0, w: 0.70710784}
+  m_LocalPosition: {x: -0.54999256, y: 0, z: -8.266688}
+  m_LocalScale: {x: 6.666666, y: 1, z: 0.15}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2010264032}
+  m_Father: {fileID: 1275899053}
   m_LocalEulerAnglesHint: {x: 0, y: -179.999, z: 0}
 --- !u!65 &367249433
 BoxCollider:
@@ -5045,7 +5045,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4e9074eeee90bcc48b94a6b9dbacc46c, type: 2}
+  - {fileID: 2100000, guid: 7908b679406e4f741943da60057d4d06, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6065,7 +6065,7 @@ GameObject:
   - component: {fileID: 411520658}
   - component: {fileID: 411520657}
   m_Layer: 0
-  m_Name: Cube (52)
+  m_Name: kitchhentileblockout2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6079,12 +6079,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 411520655}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0.000004485249}
-  m_LocalPosition: {x: -3.6, y: 1.1, z: -3.85}
-  m_LocalScale: {x: 1, y: 0.5, z: 0.15}
+  m_LocalRotation: {x: -0, y: -0.70710576, z: -0, w: 0.70710784}
+  m_LocalPosition: {x: -0.54999673, y: 0, z: -3.6000214}
+  m_LocalScale: {x: 6.666666, y: 1, z: 0.15}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2010264032}
+  m_Father: {fileID: 1275899053}
   m_LocalEulerAnglesHint: {x: 0, y: -179.999, z: 0}
 --- !u!65 &411520657
 BoxCollider:
@@ -6132,7 +6132,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4e9074eeee90bcc48b94a6b9dbacc46c, type: 2}
+  - {fileID: 2100000, guid: 7908b679406e4f741943da60057d4d06, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7087,6 +7087,67 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 458153861}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &481509077
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.09
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.055
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.288
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.70710677
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2dfc4143507c4044b9a5f9b7c022ebb8, type: 2}
+    - target: {fileID: 919132149155446097, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
+      propertyPath: m_Name
+      value: Kitchen_TileLarge
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1ef74508e7dfd3e4fa8df8681360f2e6, type: 3}
 --- !u!1 &495596675
 GameObject:
   m_ObjectHideFlags: 0
@@ -8808,7 +8869,7 @@ GameObject:
   - component: {fileID: 568642143}
   - component: {fileID: 568642142}
   m_Layer: 0
-  m_Name: Cube (51)
+  m_Name: kitchentileblockout1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8822,12 +8883,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 568642140}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7071047, z: -0, w: 0.7071089}
-  m_LocalPosition: {x: -4.14, y: 1.1, z: -3.3}
-  m_LocalScale: {x: 1, y: 0.5, z: 0.15}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2010264032}
+  m_Father: {fileID: 1275899053}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!65 &568642142
 BoxCollider:
@@ -8875,7 +8936,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4e9074eeee90bcc48b94a6b9dbacc46c, type: 2}
+  - {fileID: 2100000, guid: 7908b679406e4f741943da60057d4d06, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10197,7 +10258,7 @@ GameObject:
   - component: {fileID: 640284270}
   - component: {fileID: 640284269}
   m_Layer: 0
-  m_Name: Cube (49)
+  m_Name: kitchentileblockout4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10211,12 +10272,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 640284267}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7071047, z: -0, w: 0.7071089}
-  m_LocalPosition: {x: -4.14, y: 1.1, z: -1.3}
-  m_LocalScale: {x: 1, y: 0.5, z: 0.15}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 2, y: 0, z: 0.000079472855}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2010264032}
+  m_Father: {fileID: 1275899053}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!65 &640284269
 BoxCollider:
@@ -10264,7 +10325,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4e9074eeee90bcc48b94a6b9dbacc46c, type: 2}
+  - {fileID: 2100000, guid: 7908b679406e4f741943da60057d4d06, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11231,7 +11292,7 @@ GameObject:
   - component: {fileID: 755052719}
   - component: {fileID: 755052718}
   m_Layer: 0
-  m_Name: Cube (50)
+  m_Name: kitchentileblockout5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11245,12 +11306,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 755052716}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7071047, z: -0, w: 0.7071089}
-  m_LocalPosition: {x: -4.14, y: 1.1, z: -2.3}
-  m_LocalScale: {x: 1, y: 0.5, z: 0.15}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1, y: 0, z: 0.000039736427}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2010264032}
+  m_Father: {fileID: 1275899053}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!65 &755052718
 BoxCollider:
@@ -11298,7 +11359,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4e9074eeee90bcc48b94a6b9dbacc46c, type: 2}
+  - {fileID: 2100000, guid: 7908b679406e4f741943da60057d4d06, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14224,6 +14285,67 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 917999261}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &934114827
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.518
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.055
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.794
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2dfc4143507c4044b9a5f9b7c022ebb8, type: 2}
+    - target: {fileID: 919132149155446097, guid: d922952aface7214e90a546d3276eaaa, type: 3}
+      propertyPath: m_Name
+      value: Kitchen_TileSmall
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d922952aface7214e90a546d3276eaaa, type: 3}
 --- !u!1 &949957794
 GameObject:
   m_ObjectHideFlags: 0
@@ -17128,6 +17250,7 @@ Transform:
   - {fileID: 307607583}
   - {fileID: 1702269541}
   - {fileID: 578812001}
+  - {fileID: 1275899053}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1244650976
@@ -17420,6 +17543,42 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1272064332}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1275899052
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1275899053}
+  m_Layer: 0
+  m_Name: KitchenTileBlockouts
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &1275899053
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1275899052}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.7071047, z: -0, w: 0.7071089}
+  m_LocalPosition: {x: -4.14, y: 1.05, z: -3.3}
+  m_LocalScale: {x: 1, y: 0.65, z: 0.15}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 568642141}
+  - {fileID: 411520656}
+  - {fileID: 367249432}
+  - {fileID: 640284268}
+  - {fileID: 755052717}
+  m_Father: {fileID: 1244210285}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1290208837
 GameObject:
   m_ObjectHideFlags: 0
@@ -30016,11 +30175,6 @@ Transform:
   - {fileID: 1900867644}
   - {fileID: 287170345}
   - {fileID: 1404025503}
-  - {fileID: 640284268}
-  - {fileID: 755052717}
-  - {fileID: 568642141}
-  - {fileID: 411520656}
-  - {fileID: 367249432}
   - {fileID: 1731462635}
   - {fileID: 1792217145}
   - {fileID: 285900637}
@@ -32502,3 +32656,5 @@ SceneRoots:
   - {fileID: 386964356}
   - {fileID: 1449003255}
   - {fileID: 1322430322}
+  - {fileID: 481509077}
+  - {fileID: 934114827}
