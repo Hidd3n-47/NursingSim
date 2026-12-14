@@ -1,5 +1,5 @@
+using System.Linq;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class SolutionChecker : MonoBehaviour
@@ -10,53 +10,42 @@ public class SolutionChecker : MonoBehaviour
     {
         int correctCount = 0;
 
-        bool sol1, sol2, sol3;
-        GetSolution(out sol1, out sol2, out sol3);
+        bool[] slns = GetSolution();
+        bool[] subd = GetSubmitted();
 
-        bool ans1, ans2, ans3;
-        GetSubmitted(out ans1, out ans2, out ans3);
-
-        correctCount += (sol1 == ans1 ? 1 : 0);
-        correctCount += (sol2 == ans2 ? 1 : 0);
-        correctCount += (sol3 == ans3 ? 1 : 0);
-
-        Debug.Log($"Correct Answers: {correctCount} / 3");
-    }
-
-    private void GetSolution(out bool q1, out bool q2, out bool q3)
-    {
-        Item[] items = Resources.FindObjectsOfTypeAll(typeof(Item)) as Item[];
-
-        q1 = true;
-        q2 = true;
-        q3 = true;
-
-        foreach (Item item in items)
+        for (int i = 0; i < slns.Length; ++i)
         {
-            if (item.RelatedQuestionIndex == 0)
+            if (slns[i] == subd[i])
             {
-                q1 &= item.ObjectType == ObjectType.Positive;
-            }
-            if (item.RelatedQuestionIndex == 1)
-            {
-                q2 &= item.ObjectType == ObjectType.Positive;
-            }
-            if (item.RelatedQuestionIndex == 2)
-            {
-                q3 &= item.ObjectType == ObjectType.Positive;
+                ++correctCount;
             }
         }
 
-        Debug.Log($"Sln: {q1} | {q2} | {q3}");
+        Debug.Log($"Correct Answers: {correctCount} / {slns.Length}");
     }
 
-    private void GetSubmitted(out bool a1, out bool a2, out bool a3)
+    private bool[] GetSolution()
     {
-        var parent = _clipboard.GetChild(0).GetChild(1);
-        a1 = parent.GetChild(3).GetChild(0).GetComponent<TextMeshProUGUI>().text == "Yes";
-        a2 = parent.GetChild(5).GetChild(0).GetComponent<TextMeshProUGUI>().text == "Yes";
-        a3 = parent.GetChild(7).GetChild(0).GetComponent<TextMeshProUGUI>().text == "Yes";
+        Item[] items = Resources.FindObjectsOfTypeAll(typeof(Item)) as Item[];
+        int count    = items.Select(t => t.RelatedQuestionIndex).Distinct().Count();
+        bool[] slns  = new bool[count];
 
-        Debug.Log($"Submitted: {a1} | {a2} | {a3}");
+        for (int i = 0; i < slns.Length; ++i)
+        {
+            slns[i] = true;
+        }
+
+        for (int i = 0; i < items.Length; ++i)
+        {
+            slns[items[i].RelatedQuestionIndex] &= items[i].ObjectType == ObjectType.Positive;
+        }
+
+        return slns;
+    }
+
+    private bool[] GetSubmitted()
+    {
+        ClipboardAnswer[] submitted = _clipboard.GetComponentsInChildren<ClipboardAnswer>();
+        return submitted.Select(t => t.EnteredAnswer).ToArray();
     }
 }
