@@ -3079,30 +3079,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1449003254}
-    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1449003254}
+    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: CheckSolution
       objectReference: {fileID: 0}
     - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: SolutionChecker, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4432268970572566696, guid: 4b7ee017980e303458aa72b149104857, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5119286873505150448, guid: 4b7ee017980e303458aa72b149104857, type: 3}
@@ -3136,6 +3136,14 @@ PrefabInstance:
     - target: {fileID: 7192921418745301716, guid: 4b7ee017980e303458aa72b149104857, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7253340206691913154, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: m_Size
+      value: 0.33333325
+      objectReference: {fileID: 0}
+    - target: {fileID: 7253340206691913154, guid: 4b7ee017980e303458aa72b149104857, type: 3}
+      propertyPath: m_Value
+      value: 0.9999998
       objectReference: {fileID: 0}
     - target: {fileID: 7496562723316524430, guid: 4b7ee017980e303458aa72b149104857, type: 3}
       propertyPath: m_Enabled
@@ -9196,6 +9204,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SolutionChecker
   _clipboard: {fileID: 503260509}
+  _correctColor: {r: 0, g: 1, b: 0, a: 1}
+  _incorrectColor: {r: 1, g: 0, b: 0, a: 1}
 --- !u!4 &1449003255
 Transform:
   m_ObjectHideFlags: 0

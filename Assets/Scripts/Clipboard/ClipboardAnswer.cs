@@ -12,6 +12,11 @@ public class ClipboardAnswer : MonoBehaviour
                                           .GetComponent<TextMeshProUGUI>()
                                           .text == "Yes";
 
+    public string DropDownText => transform.GetChild(1)
+                                           .GetChild(0)
+                                           .GetComponent<TextMeshProUGUI>()
+                                           .text; 
+
     private void Awake()
     {
         _questionText.text = _question;

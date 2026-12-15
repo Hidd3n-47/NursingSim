@@ -28,6 +28,14 @@ internal class PlayerClipboardState : IState
 
     private PlayerInfo _playerInfo;
 
+    public bool IsSolution { get; set; } = false;
+    public bool ChangeState =>  !_playerInfo.ViewingClipboard && !IsSolution;
+
+    public void SetInSolution()
+    {
+        IsSolution = true;
+    }
+
     private void Start()
     {
         _playerInfo = GetComponentInParent<PlayerInfo>();
@@ -47,7 +55,7 @@ internal class PlayerClipboardState : IState
 
     public override void StateUpdate()
     {
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        if (Keyboard.current.spaceKey.wasPressedThisFrame && !IsSolution)
         {
             isViewing = false;
         }

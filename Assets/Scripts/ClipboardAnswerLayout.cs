@@ -7,22 +7,17 @@ public class ClipboardAnswerLayout : MonoBehaviour
 
     private void Awake()
     {
-        ClipboardAnswer[] answers = GetComponentsInChildren<ClipboardAnswer>();
-
         float currentHeight = startingHeight;
 
-        foreach (ClipboardAnswer answer in answers)
+        for (int i = 0; i < transform.childCount; ++i)
         {
-            RectTransform rectTransform = answer.GetComponent<RectTransform>();
+            RectTransform t = transform.GetChild(i) as RectTransform;
 
-            if (rectTransform == null)
-                continue;
-
-            Vector2 position = rectTransform.anchoredPosition;
+            Vector2 position = t.anchoredPosition;
             position.y = currentHeight;
-            rectTransform.anchoredPosition = position;
+            t.anchoredPosition = position;
 
-            currentHeight -= rectTransform.rect.height + spacing;
+            currentHeight -= spacing;
         }
     }
 }
