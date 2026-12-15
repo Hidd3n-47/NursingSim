@@ -6,7 +6,7 @@ public enum ObjectType
 {
     Positive,
     Nothing,
-    Hazard
+    Negative
 }
 
 [Serializable]

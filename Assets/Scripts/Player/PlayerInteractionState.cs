@@ -11,7 +11,6 @@ internal class PlayerInteractionState : IState
     [SerializeField] private Transform _inspectPoint;
 
     [Header("Settings")]
-    [SerializeField] private float reachDistance = 3f;
     [SerializeField] private float _moveSpeed     = 10f;
     [SerializeField] private float _rotationSpeed = 0.5f;
 

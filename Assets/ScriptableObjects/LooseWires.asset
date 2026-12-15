@@ -16,4 +16,6 @@ MonoBehaviour:
   interactable: 0
   variants:
   - prefab: {fileID: -8679921383154817045, guid: 201ecb252099eba46bdfbbf1ca12ad2d, type: 3}
+    type: 0
+  - prefab: {fileID: 2290431503146277926, guid: ca68f433eaca9e74080762f766484749, type: 3}
     type: 2
