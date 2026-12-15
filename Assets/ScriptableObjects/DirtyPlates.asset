@@ -15,7 +15,7 @@ MonoBehaviour:
   relatedQuestionIndex: 6
   interactable: 0
   variants:
-  - prefab: {fileID: 2290431503146277926, guid: ca68f433eaca9e74080762f766484749, type: 3}
+  - prefab: {fileID: 7516443224543618150, guid: 2aae1bf562cfe3a478778fb33a3884c7, type: 3}
     type: 0
   - prefab: {fileID: 8967457377021154153, guid: c8562b5116c1f824c937dbcd3e3da5cb, type: 3}
     type: 2
