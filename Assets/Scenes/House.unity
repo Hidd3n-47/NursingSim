@@ -167,6 +167,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
       propertyPath: m_Name
       value: Kitchen_CabinetHigh1
@@ -518,6 +530,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 29a3f7f77f7c18641b57cf34a3086670, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 29a3f7f77f7c18641b57cf34a3086670, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 29a3f7f77f7c18641b57cf34a3086670, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: 29a3f7f77f7c18641b57cf34a3086670, type: 3}
       propertyPath: m_Name
       value: Kitchen_CabinetHigh2
@@ -883,7 +907,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+  - {fileID: 2100000, guid: ab396a149353a7d489d517713d55af58, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -963,6 +987,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
       propertyPath: m_Name
       value: Kitchen_Drawer1
@@ -1298,7 +1330,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+  - {fileID: 2100000, guid: ab396a149353a7d489d517713d55af58, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1941,7 +1973,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2025,6 +2057,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cabinet2
@@ -2285,7 +2325,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+  - {fileID: 2100000, guid: ab396a149353a7d489d517713d55af58, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2509,7 +2549,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2769,7 +2809,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3105,6 +3145,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 21dabf1ebf1a45c458cf4f0bb831d839, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: 21dabf1ebf1a45c458cf4f0bb831d839, type: 3}
       propertyPath: m_Name
       value: Couch2Seat_HighTemp
@@ -4114,7 +4158,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4226,7 +4270,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4606,7 +4650,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4885,6 +4929,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 21dabf1ebf1a45c458cf4f0bb831d839, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: 21dabf1ebf1a45c458cf4f0bb831d839, type: 3}
       propertyPath: m_Name
       value: Couch2Seat_HighTemp (1)
@@ -4918,7 +4966,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b42a74c088dd96440af57832c6342adf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.0015
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b42a74c088dd96440af57832c6342adf, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4952,6 +5000,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: b42a74c088dd96440af57832c6342adf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e72f8bc9ee0e85f4884b65b6aa5489fc, type: 2}
+    - target: {fileID: -7511558181221131132, guid: b42a74c088dd96440af57832c6342adf, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 02180f0263ff473499fc335c1e39a9c3, type: 2}
+    - target: {fileID: -7511558181221131132, guid: b42a74c088dd96440af57832c6342adf, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8aadc96393f2e6047b664d29bfc517a6, type: 2}
+    - target: {fileID: -7511558181221131132, guid: b42a74c088dd96440af57832c6342adf, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 94f313dfc4f98e845be11da21d1bf8e0, type: 2}
     - target: {fileID: 919132149155446097, guid: b42a74c088dd96440af57832c6342adf, type: 3}
       propertyPath: m_Name
       value: Kitchen_Sink1
@@ -5380,7 +5444,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5497,7 +5561,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5892,7 +5956,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3112392aba541e042a4110cd86b07b44, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.85231006
+      value: -0.836
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3112392aba541e042a4110cd86b07b44, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5922,6 +5986,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3112392aba541e042a4110cd86b07b44, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: 3112392aba541e042a4110cd86b07b44, type: 3}
       propertyPath: m_Name
       value: Kitchen_Divider3
@@ -6152,7 +6220,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6641,7 +6709,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7454,7 +7522,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7808,6 +7876,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
       propertyPath: m_Name
       value: Kitchen_CabinetHigh3
@@ -7870,6 +7950,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: b963c03cec6b7714895b92e4e50f926a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
     - target: {fileID: 919132149155446097, guid: b963c03cec6b7714895b92e4e50f926a, type: 3}
       propertyPath: m_Name
       value: LivingRoomSkirting2
@@ -8532,6 +8616,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cabinet5
@@ -8826,6 +8918,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2bd2cc129549ef048aa68a9a34704f56, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
     - target: {fileID: 919132149155446097, guid: 2bd2cc129549ef048aa68a9a34704f56, type: 3}
       propertyPath: m_Name
       value: LivingRoomSkirtingHigher
@@ -8979,10 +9075,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -6594853249786078948, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e72f8bc9ee0e85f4884b65b6aa5489fc, type: 2}
+    - target: {fileID: -6594853249786078948, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 634499bb1c7c88048bfa0953ffa86120, type: 2}
     - target: {fileID: 919132149155446097, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cooker
       objectReference: {fileID: 0}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 634499bb1c7c88048bfa0953ffa86120, type: 2}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b5c3dcb7f36d5ae47a58e5bdff3f00e1, type: 2}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 07e1c8ee90344cb429dbfc31f81dfd73, type: 2}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2100000, guid: df26402223ce50d4a9eb8bd0ee24aa5f, type: 2}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[4]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 71275a5f2e6f32445b91535a7ce68f44, type: 2}
+    - target: {fileID: 4467487307996498467, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
+      propertyPath: 'm_Materials.Array.data[5]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e72f8bc9ee0e85f4884b65b6aa5489fc, type: 2}
     - target: {fileID: 7473263314221991748, guid: 19205cad2535fb2498eca4269f7e3979, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.1268
@@ -9444,6 +9572,118 @@ MonoBehaviour:
   _spawnedPrefab: {fileID: 7799305073381610213, guid: 2a72fc4f1473a85428cb41d15e143630, type: 3}
   _spawnChance: 100
   _debugSphereColor: {r: 1, g: 0.5476827, b: 0, a: 1}
+--- !u!1 &1398544793
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1398544794}
+  - component: {fileID: 1398544797}
+  - component: {fileID: 1398544796}
+  - component: {fileID: 1398544795}
+  m_Layer: 0
+  m_Name: Cube (19)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1398544794
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398544793}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.0000014603138, z: -0, w: 1}
+  m_LocalPosition: {x: 1.065, y: 1.2, z: 0.256}
+  m_LocalScale: {x: 2, y: 2.4, z: 0.15}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2010264032}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1398544795
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398544793}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1398544796
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398544793}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1398544797
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398544793}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1398817376
 GameObject:
   m_ObjectHideFlags: 0
@@ -9623,6 +9863,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cabinet3
@@ -9685,6 +9933,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: 70ee47ae0d2de054889e3167e5a729eb, type: 3}
       propertyPath: m_Name
       value: Kitchen_Drawer2
@@ -9779,7 +10035,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10114,6 +10370,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cabinet1
@@ -10239,7 +10503,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10523,6 +10787,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: f5da14340bdcaff4e816228dbf13c320, type: 3}
       propertyPath: m_Name
       value: Kitchen_Cabinet4
@@ -10926,7 +11198,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10980,7 +11252,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 37219e02cf9da5b4c9864319d088db83, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.836
+      value: -1.833
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 37219e02cf9da5b4c9864319d088db83, type: 3}
       propertyPath: m_LocalRotation.w
@@ -11557,7 +11829,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11889,7 +12161,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12043,6 +12315,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 49e5a829de598f943be200f0a8cfe462, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 49e5a829de598f943be200f0a8cfe462, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
     - target: {fileID: 919132149155446097, guid: 49e5a829de598f943be200f0a8cfe462, type: 3}
       propertyPath: m_Name
       value: Kitchen_CabinetSink
@@ -12184,6 +12464,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 764f975eb88e17a44bbb9f8e25a19366, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e6fb97f0641e4348a4e99adbb97674c, type: 2}
+    - target: {fileID: -7511558181221131132, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e367a7522151cbe438c43cc0fb6daa4e, type: 2}
     - target: {fileID: 919132149155446097, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
       propertyPath: m_Name
       value: Kitchen_CabinetHigh4
@@ -12766,7 +13058,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12878,7 +13170,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13834,7 +14126,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: f4a53d9c4ad9f854395283ecade90527, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14258,8 +14550,8 @@ Transform:
   - {fileID: 719243087}
   - {fileID: 522280344}
   - {fileID: 2065454763}
-  - {fileID: 2086951300}
   - {fileID: 1966031491}
+  - {fileID: 1398544794}
   - {fileID: 610340140}
   - {fileID: 1722189062}
   - {fileID: 1627101180}
@@ -14578,7 +14870,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8227101326886110109, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
+  - {fileID: 2100000, guid: 57a14535cc8b10142a5bafde1ef5fbe6, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14609,118 +14901,6 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2065454762}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &2086951299
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2086951300}
-  - component: {fileID: 2086951303}
-  - component: {fileID: 2086951302}
-  - component: {fileID: 2086951301}
-  m_Layer: 0
-  m_Name: Cube (46)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2086951300
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2086951299}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.0500001, y: 1.2, z: 0.39}
-  m_LocalScale: {x: 2, y: 2.4, z: 0.15}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2010264032}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &2086951301
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2086951299}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &2086951302
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2086951299}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: -8227101326886110109, guid: cadf95784b8e0084e8bda5357bc62202, type: 3}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &2086951303
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2086951299}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &2106825473
 PrefabInstance:
