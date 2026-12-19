@@ -18,9 +18,6 @@ internal class PlayerClipboardState : IState
     [Tooltip("How fast the item moves between positions")]
     [SerializeField] private float lerpSpeed = 10f;
 
-    [Tooltip("True = Press Space to toggle | False = Hold Space to view")]
-    [SerializeField] private bool toggleMode = true;
-
     [Tooltip("Rotation offset applied when in the view position")]
     [SerializeField] private Vector3 viewRotationOffset = new Vector3(-90f, 0f, 0f);
 
