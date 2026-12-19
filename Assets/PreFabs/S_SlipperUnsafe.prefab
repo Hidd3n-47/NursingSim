@@ -119,6 +119,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1940387588894739517}
   - component: {fileID: 7656189487390032265}
+  - component: {fileID: 7019310964913230470}
   m_Layer: 3
   m_Name: S_SlipperUnsafe
   m_TagString: Untagged
@@ -163,3 +164,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.26115897, y: 0.07899672, z: 0.27163288}
   m_Center: {x: 0.00064472854, y: 0.029597372, z: -0.078557506}
+--- !u!114 &7019310964913230470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6307930115210769253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98c29e96ec0518740ab58ce2766dfbfc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpinInteractable
+  _playerCamera: {fileID: 0}
+  _inspectPoint: {fileID: 0}
+  _moveSpeed: 10
+  _rotationSpeed: 0.5

@@ -93,6 +93,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 35bccfe52021ebe419d82792f58249b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInfo
+  PlayerCamera: {fileID: 7536255788779957232}
+  InspectionPoint: {fileID: 2076583925211633578}
   InpsectedItem: {fileID: 0}
   ViewingClipboard: 0
 --- !u!1 &1548482690867904509
@@ -225,10 +227,6 @@ MonoBehaviour:
   _conditions:
   - {fileID: 7377524707762237538}
   - {fileID: 233220191672995002}
-  _playerCamera: {fileID: 7536255788779957232}
-  _inspectPoint: {fileID: 2076583925211633578}
-  _moveSpeed: 10
-  _rotationSpeed: 0.5
 --- !u!114 &7377524707762237538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -620,7 +618,6 @@ MonoBehaviour:
   _obstacleLayer:
     serializedVersion: 2
     m_Bits: 8
-  _walkPromptUI: {fileID: 0}
   _horizontalRotationObject: {fileID: 2332535865499313422}
   _clickEffectPrefab: {fileID: 213965286020155696, guid: 195847839e09c664c84c882cc9904150, type: 3}
   _surfaceOffset: 0.05
@@ -692,6 +689,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1831651851177984857, guid: 5668b61d77d43114280576fcb771c2ce, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 200.00008
+      objectReference: {fileID: 0}
     - target: {fileID: 1875211988841540471, guid: 5668b61d77d43114280576fcb771c2ce, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -735,6 +736,10 @@ PrefabInstance:
     - target: {fileID: 2153736060504708815, guid: 5668b61d77d43114280576fcb771c2ce, type: 3}
       propertyPath: m_Size
       value: 0.3333333
+      objectReference: {fileID: 0}
+    - target: {fileID: 2153736060504708815, guid: 5668b61d77d43114280576fcb771c2ce, type: 3}
+      propertyPath: m_Value
+      value: -0.0000004577636
       objectReference: {fileID: 0}
     - target: {fileID: 4956216683725179813, guid: 5668b61d77d43114280576fcb771c2ce, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size

@@ -18,7 +18,6 @@ internal class PlayerControllerState : IState
     [SerializeField] private float        _maxClickDistance = 100f;
     [SerializeField] private LayerMask    _walkableLayer    = ~0;
     [SerializeField] private LayerMask    _obstacleLayer;
-    [SerializeField] private Transform    _walkPromptUI;
     [SerializeField] private Transform    _horizontalRotationObject;
 
     [Header("Click Effect")]
@@ -82,17 +81,33 @@ internal class PlayerControllerState : IState
 
         LayerMask combinedMask = _walkableLayer | _obstacleLayer;
 
-        bool canWalkHere = false;
+        bool hovering    = false;
 
-        bool hovering = false;
-
-        if (Physics.Raycast(ray, out RaycastHit hit, _maxClickDistance, combinedMask))
+        if (Physics.Raycast(ray, out RaycastHit hit, _maxClickDistance, -1))
         {
-            //todo distance.
+            //todo both if's can be made nicer.
+            if (((1 << hit.collider.gameObject.layer) & _walkableLayer) != 0)
+            {
+                if (Mouse.current.leftButton.wasPressedThisFrame)
+                {
+                    _agent.SetDestination(hit.point);
+
+                    SpawnClickEffect(hit.point);
+                    return;
+                }
+            }
+
             //todo not moving.
             //todo maybe nicer??
-            if (((1 << hit.collider.gameObject.layer) & _obstacleLayer) != 0 && Vector3.Distance(hit.transform.position, transform.position) < _distanceToInteract)
+            if (Vector3.Distance(hit.transform.position, transform.position) < _distanceToInteract)
             {
+                IInteractable interactable = hit.collider.gameObject.GetComponent<IInteractable>();
+
+                if (!interactable)
+                {
+                    return;
+                }
+
                 hovering = true;
 
                 if (_hitObject && _hitObject != hit.transform)
@@ -112,7 +127,7 @@ internal class PlayerControllerState : IState
 
                 if (Mouse.current.leftButton.wasPressedThisFrame)
                 {
-                    _playerInfo.InpsectedItem = hit.transform;
+                    _playerInfo.InpsectedItem = interactable;
                     return;
                 }
             }
@@ -124,27 +139,6 @@ internal class PlayerControllerState : IState
                     item.enabled = false;
                 }
             }
-
-            //todo both if's can be made nicer.
-            if (((1 << hit.collider.gameObject.layer) & _walkableLayer) != 0)
-            {
-                canWalkHere = true;
-
-                if (Mouse.current.leftButton.wasPressedThisFrame)
-                {
-                    _agent.SetDestination(hit.point);
-
-                    SpawnClickEffect(hit.point);
-                }
-            }
-
-        }
-
-        //todo I think we can remove this or change this to when we hover.
-        // Show or hide the UI prompt based on the hover result
-        if (_walkPromptUI && _walkPromptUI.gameObject.activeSelf != canWalkHere)
-        {
-            _walkPromptUI.gameObject.SetActive(canWalkHere);
         }
     }
 
